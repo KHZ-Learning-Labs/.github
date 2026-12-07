@@ -14,7 +14,7 @@ Interactive learning tools, scientific visualizations, and engineering education
 
 | Project | Focus | Live experience |
 | --- | --- | --- |
-| C from Scratch | C programming and interactive learning | [Explore](https://c-from-scratch.pages.dev/) |
+| [C from Scratch](https://github.com/KHZ-Learning-Labs/C-from-Scratch) | C programming and interactive learning | [Explore](https://c-from-scratch.pages.dev/) |
 | Calculus from Zero | Calculus and mathematical visualization | [Explore](https://kxx07.github.io/) |
 
 ## Engineering approach
