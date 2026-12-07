@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="logo.png" width="112" height="112" alt="KHZ Learning Labs blue L logo">
+
 # KHZ Learning Labs
 
 **Engineering · Science · Education**
@@ -15,7 +17,7 @@ Interactive learning tools, scientific visualizations, and engineering education
 | Project | Focus | Live experience |
 | --- | --- | --- |
 | [C from Scratch](https://github.com/KHZ-Learning-Labs/C-from-Scratch) | C programming and interactive learning | [Explore](https://c-from-scratch.pages.dev/) |
-| Calculus from Zero | Calculus and mathematical visualization | [Explore](https://kxx07.github.io/) |
+| [Calculus from Zero](https://github.com/kxx07/kxx07.github.io) | Calculus and mathematical visualization | [Explore](https://kxx07.github.io/) |
 
 ## Engineering approach
 
@@ -24,7 +26,7 @@ Interactive learning tools, scientific visualizations, and engineering education
 - Accessible, multilingual educational experiences.
 - Testing, documentation, and continuous improvement.
 
-Public project showcases present the educational experience and engineering approach. Private development repositories preserve source code, tooling, and release archives.
+Project pages describe the learning experience and how each platform is built.
 
 ---
 
